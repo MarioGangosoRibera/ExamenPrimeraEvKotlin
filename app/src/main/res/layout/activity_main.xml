@@ -83,7 +83,7 @@
                 android:layout_weight="1" />
 
             <Switch
-                android:id="@+id/switch2"
+                android:id="@+id/switch_filtro_tipo"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="8dp"
@@ -141,7 +141,7 @@
                 android:inputType="numberDecimal" />
 
             <Switch
-                android:id="@+id/switch1"
+                android:id="@+id/switch_importe"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="8dp"
@@ -174,7 +174,7 @@
         app:layout_constraintTop_toBottomOf="@+id/button_anadir">
 
         <TextView
-            android:id="@+id/textView8"
+            android:id="@+id/textViewImporte"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
